@@ -1,6 +1,8 @@
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 PROJECT_DIRS = [
     "data/db",
     "data/enroll",
